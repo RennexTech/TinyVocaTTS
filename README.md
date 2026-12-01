@@ -3,6 +3,12 @@ TinyVoca is super small, has 2 voices and runs 40x faster than all the TTS's we 
 
 Click on the .bat file, everything gets auto-configured, mdoels get downloaded in the background, the GUI auto-launches.
 
+CustomTkinter a better looking version of Tkinter: 
+
+<img width="1242" height="932" alt="image" src="https://github.com/user-attachments/assets/10ccd9af-585f-439d-b06e-782a7763e3d8" />
+
+Or this version plain tkinter:
+
 <img width="1179" height="894" alt="image" src="https://github.com/user-attachments/assets/216b3a23-7732-48fc-9e40-0cf2bea4c0cd" />
 
 The new version has a dropdown to choose the latest voices, which the TinyVoca Community made within a week of its release:
