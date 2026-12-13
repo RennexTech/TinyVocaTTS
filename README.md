@@ -1,5 +1,9 @@
-# TinyVocaTTS
-TinyVoca is super small, has 2 voices and runs 40x faster than all the TTS's we have my repos.
+# TinyVocaTTS and TinyEcho the Transcriber
+
+This is the new one TinyEcho:
+<img width="1043" height="892" alt="image" src="https://github.com/user-attachments/assets/a4c355f7-0ece-429b-9fe2-2cf61a11a0c1" />
+
+TinyVoca is super small, has 34 voices and runs 40x faster than all the TTS's we have my repos.
 
 Click on the .bat file, everything gets auto-configured, mdoels get downloaded in the background, the GUI auto-launches.
 
